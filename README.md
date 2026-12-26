@@ -80,6 +80,12 @@
       <td>-</td>
       <td>搜索群、频道、影视、音乐、新闻等内容。</td>
     </tr>
+    <tr>
+      <td><b>瞎搜</b></td>
+      <td><a href="https://t.me/xiasousouBot">@xiasousouBot</a></td>
+      <td>-</td>
+      <td>免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索。落地页：https://xiasousou.pages.dev/</td>
+    </tr>
   </tbody>
 </table>
 

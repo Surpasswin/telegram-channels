@@ -80,6 +80,12 @@
       <td></td>
       <td>发送词语即可搜索关联群组与频道资源。</td>
     </tr>
+    <tr>
+      <td><b>秒搜</b></td>
+      <td><a href="https://t.me/miao6bot?start=seo">@miao6bot</a> · <a href="https://miao6bot.cc">网页版</a></td>
+      <td></td>
+      <td>中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。</td>
+    </tr>
   </tbody>
 </table>
 
